@@ -1,0 +1,93 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Cheval, Boris": {
+      "orcid": "0000-0002-6236-4673",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Tipura, Eda": {},
+    "Burra, Nicolas": {},
+    "Frossard, Jaromil": {},
+    "Orsholits, Dan": {
+      "orcid": "0000-0003-4131-4148",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Radel, Rémi": {},
+    "Boisgontier, Matthieu P.": {
+      "orcid": "0000-0001-9376-3071",
+      "affiliations": [
+        {
+          "name": "University of Bristish Columbia"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1169140",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001789",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001789",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Avoiding Sedentary Behaviors Requires More Cortical Resources Than Avoiding Physical Activity",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "73.10 MB (582 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains EEG recordings from a study investigating the cortical resources involved in avoiding sedentary behaviors compared with avoiding physical activity. It comprises 290 converted recordings in BIDS format, derived from a public Zenodo deposit. The data support analyses of neural correlates of approach and avoidance tendencies toward physical activity and sedentary behavior.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sedentary behavior"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "approach-avoidance"
+    },
+    {
+      "term": "cortical resources"
+    }
+  ],
+  "source_hash": "b79ae1ad705a4f9ac81b90cb312e2767a9d60f9d3c82a11ac3c34f17f0bb97a2"
+}
