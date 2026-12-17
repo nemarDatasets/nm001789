@@ -1,0 +1,25 @@
+{
+  "Name": "Avoiding Sedentary Behaviors Requires More Cortical Resources Than Avoiding Physical Activity",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Cheval, Boris",
+    "Tipura, Eda",
+    "Burra, Nicolas",
+    "Frossard, Jaromil",
+    "Orsholits, Dan",
+    "Radel, R\u00e9mi",
+    "Boisgontier, Matthieu P."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.1169140",
+      "Version": "1.0.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
