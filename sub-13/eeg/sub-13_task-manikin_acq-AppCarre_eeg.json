@@ -1,0 +1,26 @@
+{
+  "TaskName": "manikin",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": {
+    "Bandpass": {
+      "LowCutoff": 0.1,
+      "HighCutoff": 30
+    }
+  },
+  "RecordingDuration": 2.0,
+  "RecordingType": "epoched",
+  "EEGReference": "Earlobe electrode as reported for acquisition",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "extended 10-20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "ActiveTwo",
+  "EpochLength": 2.0,
+  "TaskDescription": "Move a manikin toward or away from a stimulus. Each file contains one condition average."
+}

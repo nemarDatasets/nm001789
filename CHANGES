@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-26
+  - Regroup the 290 ERP averages by participant and condition, retaining each waveform.
+  - Describe the derivative, acquisition, source, ethics approval and condition labels.
+  - Replace placeholder scan times with file inventories and regenerate NeuralReport.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.1169140.

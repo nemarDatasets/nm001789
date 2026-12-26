@@ -48,9 +48,9 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Avoiding Sedentary Behaviors Requires More Cortical Resources Than Avoiding Physical Activity",
+  "title": "Avoiding sedentary behaviors requires more cortical resources than avoiding physical activity",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
   "modalities": [
     "eeg"
@@ -68,7 +68,7 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains EEG recordings from a study investigating the cortical resources involved in avoiding sedentary behaviors compared with avoiding physical activity. It comprises 290 converted recordings in BIDS format, derived from a public Zenodo deposit. The data support analyses of neural correlates of approach and avoidance tendencies toward physical activity and sedentary behavior.",
+  "description": "EEG derivative from the manikin approach–avoidance task. The 29 participants each contribute ten condition averages, for 290 ERP waveforms in BrainVision format. The source is Zenodo record 1169140.",
   "keywords": [
     {
       "term": "EEG"

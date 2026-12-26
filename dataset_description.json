@@ -1,8 +1,8 @@
 {
-  "Name": "Avoiding Sedentary Behaviors Requires More Cortical Resources Than Avoiding Physical Activity",
+  "Name": "Avoiding sedentary behaviors requires more cortical resources than avoiding physical activity",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Cheval, Boris",
@@ -10,16 +10,32 @@
     "Burra, Nicolas",
     "Frossard, Jaromil",
     "Orsholits, Dan",
-    "Radel, R\u00e9mi",
+    "Radel, Rémi",
     "Boisgontier, Matthieu P."
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.5281/zenodo.1169140",
-      "Version": "1.0.0"
+      "URL": "https://zenodo.org/records/1169140",
+      "DOI": "10.5281/zenodo.1169140",
+      "Version": "1"
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The University of Geneva Ethics committee approved this research and informed consent process."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Brain Vision Analyzer",
+      "Version": "2",
+      "Description": "EEG processing and condition averaging as described by Cheval et al."
+    },
+    {
+      "Name": "pybv",
+      "Version": "0.8.1",
+      "Description": "BrainVision export of the deposited ERP waveforms"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuropsychologia.2018.07.029"
   ]
 }
