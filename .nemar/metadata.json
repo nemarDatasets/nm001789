@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Avoiding sedentary behaviors requires more cortical resources than avoiding physical activity",
-  "description": "This derivative dataset contains 290 event-related potential (ERP) condition averages from 29 participants performing a manikin approach-avoidance task with physical activity, sedentary behavior, and neutral stimuli. Each participant contributes ten condition averages, exported in BrainVision format from the original Zenodo deposit. The files contain neither continuous raw EEG nor single trials.",
+  "description": "This derivative dataset contains 290 condition-averaged event-related potential (ERP) waveforms from 29 participants performing a manikin approach-avoidance task with physical activity, sedentary behavior, and neutral stimuli. Each participant contributes ten averages (approach and avoid for five stimulus categories), stored in BrainVision format with 64 EEG channels. The data were converted from a Zenodo deposit accompanying a study of cortical resources used when avoiding sedentary behaviors versus physical activity.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1,024 Hz with 64 scalp channels and an earlobe reference. The authors downsampled to 512 Hz, applied a 0.1-30 Hz passband, interpolated noisy electrodes, corrected ocular artifacts, rejected artifacts, applied baseline correction, and averaged by condition. Exported averages contain 1,024 samples per channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,12 +50,13 @@
       "term": "sedentary behavior"
     },
     {
-      "term": "physical activity"
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "motor behavior"
     }
   ],
   "related_identifiers": [
@@ -97,6 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1,024 Hz using 64 scalp channels and an earlobe reference. Per the authors, data were downsampled to 512 Hz, band-pass filtered at 0.1-30 Hz, cleaned by interpolating noisy electrodes, correcting ocular artifacts, and rejecting artifacts, then baseline-corrected and averaged by condition. Averages were exported as 64-channel, 1,024-sample files.",
-  "source_hash": "eff12c8f6d370bd4a1c2252d54a12ef39c4624cc42f2dbf507743ed5ab53181e"
+  "source_hash": "629af49b67fa02abae5c5ca7070cafecae8f4d7a4a721c6fc4edd4be2b83fa3c"
 }
