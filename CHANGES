@@ -1,4 +1,5 @@
 1.0.1	2026-12-26
+  - Document the BIDS directory layout and BrainVision companion files.
   - Regroup the 290 ERP averages by participant and condition, retaining each waveform.
   - Describe the derivative, acquisition, source, ethics approval and condition labels.
   - Replace placeholder scan times with file inventories and regenerate NeuralReport.

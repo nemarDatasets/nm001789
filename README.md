@@ -35,3 +35,7 @@ Each file stores 64 EEG channels in microvolts and 1,024 samples per channel at 
 ## Ethics
 
 The Participants section of the study report states, “The University of Geneva Ethics committee approved this research and informed consent process.”
+
+## File organization
+
+The root `participants.tsv` lists one row per person and `participants.json` defines the identifier. Each `sub-<label>/` directory contains a scans table and an `eeg/` directory. Under `eeg/`, open the BrainVision `.vhdr` header for the desired condition. Its `.eeg` companion holds the samples and the `.vmrk` file contains no trial markers. The matching EEG JSON sidecar describes acquisition and processing, and the channels TSV lists the 64 electrodes. The `derivatives/neuralreport/` directory contains the quality report and its summary.
