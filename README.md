@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001789-blue)](https://doi.org/10.82901/nemar.nm001789)
+
 # Avoiding sedentary behaviors requires more cortical resources than avoiding physical activity
 
 This EEG derivative contains 290 event-related potential (ERP) averages from the manikin approach–avoidance task. Each of the 29 participants contributes ten condition averages. The files contain neither continuous raw EEG nor individual trials.
